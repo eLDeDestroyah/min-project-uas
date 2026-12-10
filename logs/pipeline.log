@@ -1,0 +1,12 @@
+2026-12-10 14:27:56 [INFO] ===== Pipeline mulai =====
+2026-12-10 14:27:56 [INFO] Cek koneksi internet...
+2026-12-10 14:27:57 [INFO] Koneksi OK
+2026-12-10 14:27:57 [ERROR] File /home/el/code/project/mini_project/kecamatan.txt tidak ditemukan.
+2026-12-10 14:29:51 [INFO] ===== Pipeline mulai =====
+2026-12-10 14:29:51 [INFO] Cek koneksi internet...
+2026-12-10 14:29:53 [INFO] Koneksi OK
+2026-12-10 14:31:55 [INFO] Ambil data selesai: 31 sukses, 0 gagal
+2026-12-10 14:31:55 [INFO] CSV bersih diperbarui: /home/el/code/project/mini_project/data/2026-12-10/data_bersih.csv
+2026-12-10 14:31:55 [INFO] Ringkasan dibuat: /home/el/code/project/mini_project/data/2026-12-10/ringkasan.txt
+2026-12-10 14:31:55 [INFO] Ringkasan log Apache dibuat: /home/el/code/project/mini_project/data/2026-12-10/apache_ringkasan.txt
+2026-12-10 14:31:55 [INFO] ===== Pipeline selesai =====

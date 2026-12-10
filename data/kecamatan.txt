@@ -1,0 +1,32 @@
+# Format: nama_kecamatan,latitude,longitude (satu per baris)
+Bubutan,-7.2464,112.7311
+Genteng,-7.2597,112.7431
+Simokerto,-7.2392,112.7525
+Tegalsari,-7.2725,112.7372
+Bulak,-7.2378,112.785
+Kenjeran,-7.2269,112.7686
+Krembangan,-7.2261,112.7236
+Pabean Cantian,-7.2189,112.7336
+Semampir,-7.2206,112.7486
+Gubeng,-7.2756,112.7556
+Gunung Anyar,-7.3364,112.7867
+Mulyorejo,-7.2694,112.7889
+Rungkut,-7.3197,112.7794
+Sukolilo,-7.2917,112.7931
+Tambaksari,-7.2519,112.7628
+Trenggilis Mejoyo,-7.3183,112.7586
+Dukuh Pakis,-7.2917,112.7086
+Gayungan,-7.3319,112.7247
+Jambangan,-7.3247,112.7128
+Karang Pilang,-7.3333,112.6889
+Sawahan,-7.2683,112.7192
+Wiyung,-7.3119,112.6936
+Wonocolo,-7.3211,112.7381
+Wonokromo,-7.2969,112.7358
+Asemrowo,-7.2397,112.6953
+Benowo,-7.2367,112.6331
+Lakarsantri,-7.3056,112.6431
+Pakal,-7.2431,112.6069
+Sambikerep,-7.2747,112.6589
+Sukomanunggal,-7.2692,112.6931
+Tandes,-7.2583,112.6778
